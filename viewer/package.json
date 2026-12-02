@@ -1,0 +1,31 @@
+{
+  "name": "portland-tree-viewer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Map and statistics viewer for the Portland tree pipeline output",
+  "main": "server.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "serve": "node server.js",
+    "start": "npm run build && node server.js"
+  },
+  "dependencies": {
+    "chart.js": "^4.5.1",
+    "compression": "^1.8.1",
+    "express": "^4.21.2",
+    "leaflet": "^1.9.4",
+    "papaparse": "^5.6.0",
+    "react": "^19.2.8",
+    "react-chartjs-2": "^5.3.1",
+    "react-dom": "^19.2.8",
+    "react-leaflet": "^5.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.3",
+    "@vitejs/plugin-react": "^6.0.5",
+    "daisyui": "^5.7.17",
+    "tailwindcss": "^4.3.3",
+    "vite": "^8.2.1"
+  }
+}

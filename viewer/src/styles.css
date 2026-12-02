@@ -1,0 +1,17 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@theme {
+  --font-sans: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+html, body, #root { height: 100%; margin: 0; }
+body { overflow: hidden; background: var(--color-base-200); }
+
+.leaflet-container { width: 100%; height: 100%; font-family: var(--font-sans); background: #f2f1ee; }
+.leaflet-tooltip.neighborhood-tooltip { font-size: 12px; padding: 4px 8px; }
+.tabular { font-variant-numeric: tabular-nums; }
+
+/* Clicking a polygon focuses its SVG path, and the focus ring traces the
+   path's bounding box (often far off-screen).  Keep it for keyboard focus. */
+.leaflet-interactive:focus:not(:focus-visible) { outline: none; }
